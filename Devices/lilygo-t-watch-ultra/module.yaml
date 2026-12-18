@@ -1,0 +1,15 @@
+dependencies:
+  - Platforms/platform-esp32
+  - Drivers/co5300-module
+  - Drivers/cst9220-module
+  - Drivers/axp2101-module
+  - Drivers/pcf85063-module
+  - Drivers/xl9555-module
+  - Drivers/drv2605-module
+  - Drivers/sx126x-module
+  - Drivers/dummy-i2s-amp-module
+  - Drivers/gps-uart-module
+  - Drivers/audio-stream-module
+  - Drivers/pdm-mic-module
+dts: lilygo,t-watch-ultra.dts
+dts-only: true
